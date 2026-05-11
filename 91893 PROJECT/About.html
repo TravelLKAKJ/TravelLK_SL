@@ -1,0 +1,113 @@
+<html>
+<head>
+<link rel="icon" type="image/svg+xml" href="favicon.svg"><!--Favicon-->
+<meta charset="UTF-8"><!--external css for styling-->
+<link rel="stylesheet"  href="styles.css"> 
+<script src="translate.js"></script> <!--External Javascript for translation-->
+<script src="https://translate.googleapis.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+    <title>Home</title><!--Tittle--> 
+    <style>-->
+        body {
+            background-color: #fafafa;
+            margin: 5;
+            padding: 20px;
+        }
+    </style>
+    <!--sets margins to all pages at 5px and padding at 20px-->
+<div class="header">
+<table width="100%">
+    <tr>
+        <td style = "width:min-content;">
+            <a href = "index.html"><!--Making sure the logo links to the home page-->
+            <img src = "logo.svg" alt = "logo" width = "250px" height = 75px style="align-items: center" class="hover-image" class="logo">
+            </a>
+        </td>
+       
+        <td style= "align-items:center;" class="navbar"> <!--Navigation Bar Elements with links to respective pages-->
+            <a href = "Destinations.html"  class="hover-text"><b>Destinations</b></a>
+            <a href = "Accommodation.html" class="hover-text" ><b>Accommodation</b></a>
+            <a href = "Food.html" class="hover-text"><b>Food</b></a>
+            <a href = "Transport.html"   class="hover-text"><b>Transport</b></a>
+            <a href = "About.html" class="hover-text"><b>About Us</b></a>
+        </td>
+        <td style=" text-align:right; position:relative;"> <!--4 icons on right-->
+            <div style="position:relative;display:inline-block; cursor:pointer;" onclick="toggleTranslate();">
+                <img src = "translate.png" class ="hover-translate" style="padding-right: 10px;"><!--Translate feature-->
+                <div id="translateBox" style ="display:none;position:absolute;top:30px;right:0;background:white;border:2px solid #ffa500;border-radius:10px;padding:10px;z-index:9999;box-shadow:0px 4px 10px rgba(0,0,0,0.2);">
+                <div id="google_translate_element"></div>
+                </div>
+            </div>
+            
+            <img src = "favourites.png"class ="hover-main-features" style="padding-right:10px;"><!--Favourites feature-->
+            <a href="#instagram.com">
+                <img src = "instagram.png"  class ="hover-main-features" style="padding-right: 10px;"><!--Instagram link-->
+            </a>
+            <a href="Log_in.html">
+                <img src = "account.png"  class ="hover-main-features" style="padding-right:10px;"><!--Account Login page  link-->
+            </a>
+
+
+        </td>
+    </tr>
+</table>
+
+</head>
+</div>
+<br></br>
+<br></br>
+
+<table width="100%" padding:10px>
+    <tr>
+    <td width="50%"  text-align:center style="border-radius:10px; ;padding:5px; background-blend-mode:overlay;">
+        <img src="jump.jpeg" width="100%" margin-right:5px;margin-left:5px;style="border-radius:10px;" alt="Me jumping at the top of Sigiriya Rock">
+    </td>
+    <td width="50%" style="border-radius:10px;align-items:center;;padding:5px;">
+        <h1  style= "color:#2c3892; font-size:25px" class="maintext" ><b><u>About Us</u></b></h1>
+        <p class="maintext" style="font-size:14px; padding:5px;"> This is the home of TravelLLK. In our website, you can Explore Sri Lankan Destinations and get a better idea of each place, book accommodation and transport. Our main serivce is giving information to you
+            to make your travel planning much easier as all the information you need is squeezed right at your finger tips, clicks away, while also having a translate feature so you can expereince the magic of Sri Lanka in your Mother Tongue. Trusted by thousands of
+        passionate travellers from accross the globe, we want to make sure that you get the best experience possible. Please leave your feedback below. </p>
+    </td>
+    </tr>
+</table>
+<br></br>
+<br></br>
+<br></br>
+
+<h5>Image Credits </h5>
+<p> Shangrilla Hotel - https://www.shangri-la.com/hambantota/shangrila/</p>
+<p>Pickme - https://www.pickme.lk/</p>
+<p>Uber - https://www.uber.com/global/en/cities/colombo/</p>
+<p>Food Images - https://meshaunjourneys.com/blog/aluth-avurudu-in-sri-lanka-an-intro-to-the-sinhala-tamil-new-year-celebrations/</p>
+<p>Fisherman Image -https://stock.adobe.com/search?k=sri+lanka+nature</p>
+<p>Train Image - https://stock.adobe.com/search?k=sri+lanka+nature</p>
+<p>Cinemon Life - https://www.melco-resorts.com/en/properties-cod-SriLanka.html</p>
+<p>Sigiriya - https://www.srilanka.travel/sigiriya</p>
+<p>Ella - https://stock.adobe.com/nz/search?k=sri+lanka+nature</p>
+<p>Galle - https://www.srilanka.travel/galle</p>
+<p>Aliya Resort - https://www.themacollection.com/aliya-resort/</p>
+<p>TukTuk Rental - https://tuktukrental.com/</p>
+<p>Yala Leopard and Elephant Images - https://www.yalasafari.com/</p>
+<p>Jaffna - https://stock.adobe.com/search?k=sri+lanka+nature </p>
+<p>Kandy - https://lakpura.com/pages/kandy-esala-perahera?srsltid=AfmBOoo32J8D7D-yVIypvZHVTUkKzzejU0ipFeSFAwpRicTLaC97j7Sc</p>
+<p>All thanks and credits for media used go to their respective owners.</p>
+
+
+
+
+
+
+<footer class="footer">
+    <hr>
+    <p align="left">Contact Us : 02245434543 </p>
+    <p align="left">Email : travellk.enjoyoyurtravels.com</p>
+    <p align="left" id ="instagram">Follow Us : @travellk</p>
+    <p align="left">Address : No.45, Kings Road, Colombo, Sri Lanka</p>
+    <p class ="footer" >&copy; 2024 Sri Lanka Travel Guide. All rights reserved.</p>
+
+
+    <hr>
+
+</footer>
+
+
+</html>

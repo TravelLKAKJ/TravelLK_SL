@@ -1,0 +1,108 @@
+<html>
+<head>
+<link rel="icon" type="image/svg+xml" href="favicon.svg"><!--Favicon-->
+<meta charset="UTF-8"><!--external css for styling-->
+<link rel="stylesheet"  href="styles.css"> 
+<script src="translate.js"></script> <!--External Javascript for translation-->
+<script src="https://translate.googleapis.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+    <title>Home</title><!--Tittle--> -->
+    <style>-->
+        body {
+            background-color: #fafafa;
+            margin: 5;
+            padding: 20px;
+        }
+    </style>
+    <!--sets margins to all pages at 5px and padding at 20px-->
+<div class="header">
+<table width="100%">
+    <tr>
+        <td style = "width:min-content;">
+            <a href = "index.html"><!--Making sure the logo links to the home page-->
+            <img src = "logo.svg" alt = "logo" width = "250px" height = 75px style="align-items: center" class="hover-image" class="logo">
+            </a>
+        </td>
+       
+        <td style= "align-items:center;" class="navbar"> <!--Navigation Bar Elements with links to respective pages-->
+            <a href = "Destinations.html"  class="hover-text"><b>Destinations</b></a>
+            <a href = "Accommodation.html" class="hover-text" ><b>Accommodation</b></a>
+            <a href = "Food.html" class="hover-text"><b>Food</b></a>
+            <a href = "Transport.html"   class="hover-text"><b>Transport</b></a>
+            <a href = "About.html" class="hover-text"><b>About Us</b></a>
+        </td>
+        <td style=" text-align:right; position:relative;"> <!--4 icons on right-->
+            <div style="position:relative;display:inline-block; cursor:pointer;" onclick="toggleTranslate();">
+                <img src = "translate.png" class ="hover-translate" style="padding-right: 10px;"><!--Translate feature-->
+                <div id="translateBox" style ="display:none;position:absolute;top:30px;right:0;background:white;border:2px solid #ffa500;border-radius:10px;padding:10px;z-index:9999;box-shadow:0px 4px 10px rgba(0,0,0,0.2);">
+                <div id="google_translate_element"></div>
+                </div>
+            </div>
+            
+            <img src = "favourites.png"class ="hover-main-features" style="padding-right:10px;"><!--Favourites feature-->
+            <a href="#instagram.com">
+                <img src = "instagram.png"  class ="hover-main-features" style="padding-right: 10px;"><!--Instagram link-->
+            </a>
+            <a href="Log_in.html">
+                <img src = "account.png"  class ="hover-main-features" style="padding-right:10px;"><!--Account Login page  link-->
+            </a>
+
+
+        </td>
+    </tr>
+</table>
+
+</head>
+</div>
+<body>
+<table width =100% padding:10px>
+    <tr>
+        <td width="50%">
+            <img src="13.svg" alt="- Arugambay - " width="100%">
+        </td>
+        <td width="50%" text-align:center padding: 10px class="maintext">
+            <h1>- Welcome to Arugambay - </h1>
+            <p class="maintext" style="font-size:16px; padding:5px"> Arugambay, a picturesque coastal city in the Southern Province of Sri Lanka.Known for its perfect prsitine beaches with clear blue waters.
+                Perfect for the holiday atmosphere, to take a break from the normal rush in life, resting on the beach. This city is must visit and a hotspot for Surfers as it provides the perfect conditions for it.            </p>
+        
+        </td>
+    </tr>
+</table>
+<br></br>
+<hr>
+<div width =100% padding:10px>
+    <iframe 
+        width="100%" 
+        height="100%" 
+        src="https://www.youtube.com/embed/8g9ccCkT-u0?si=dd2W_y6_63-FyLaC" 
+        title="YouTube video player" 
+        frameborder="0" 
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+        referrerpolicy="strict-origin-when-cross-origin"
+        allowfullscreen>
+
+    </iframe>
+<p>Credits : https://www.youtube.com/@LalitChoudharyFilms  </p>
+
+</div>
+
+<br></br>
+<br></br>
+<br></br>
+
+<footer class="footer">
+    <hr>
+    <p align="left">Contact Us : 02245434543 </p>
+    <p align="left">Email : travellk.enjoyoyurtravels.com</p>
+    <p align="left" id ="instagram">Follow Us : @travellk</p>
+    <p align="left">Address : No.45, Kings Road, Colombo, Sri Lanka</p>
+    <p class ="footer" >&copy; 2024 Sri Lanka Travel Guide. All rights reserved.</p>
+
+
+    <hr>
+
+</footer>
+
+
+
+</body>
+</html>

@@ -1,0 +1,114 @@
+<html>
+<head>
+<link rel="icon" type="image/svg+xml" href="favicon.svg"><!--Favicon-->
+<meta charset="UTF-8"><!--external css for styling-->
+<link rel="stylesheet"  href="styles.css"> 
+<script src="translate.js"></script> <!--External Javascript for translation-->
+<script src="https://translate.googleapis.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+    <title>Home</title><!--Tittle--> 
+    <style>-->
+        body {
+            background-color: #fafafa;
+            margin: 5;
+            padding: 20px;
+        }
+    </style>
+    <!--sets margins to all pages at 5px and padding at 20px-->
+<div class="header">
+<table width="100%">
+    <tr>
+        <td style = "width:min-content;">
+            <a href = "index.html"><!--Making sure the logo links to the home page-->
+            <img src = "logo.svg" alt = "logo" width = "250px" height = 75px style="align-items: center" class="hover-image" class="logo">
+            </a>
+        </td>
+       
+        <td style= "align-items:center;" class="navbar"> <!--Navigation Bar Elements with links to respective pages-->
+            <a href = "Destinations.html"  class="hover-text"><b>Destinations</b></a>
+            <a href = "Accommodation.html" class="hover-text" ><b>Accommodation</b></a>
+            <a href = "Food.html" class="hover-text"><b>Food</b></a>
+            <a href = "Transport.html"   class="hover-text"><b>Transport</b></a>
+            <a href = "About.html" class="hover-text"><b>About Us</b></a>
+        </td>
+        <td style=" text-align:right; position:relative;"> <!--4 icons on right-->
+            <div style="position:relative;display:inline-block; cursor:pointer;" onclick="toggleTranslate();">
+                <img src = "translate.png" class ="hover-translate" style="padding-right: 10px;"><!--Translate feature-->
+                <div id="translateBox" style ="display:none;position:absolute;top:30px;right:0;background:white;border:2px solid #ffa500;border-radius:10px;padding:10px;z-index:9999;box-shadow:0px 4px 10px rgba(0,0,0,0.2);">
+                <div id="google_translate_element"></div>
+                </div>
+            </div>
+            
+            <img src = "favourites.png"class ="hover-main-features" style="padding-right:10px;"><!--Favourites feature-->
+            <a href="#instagram.com">
+                <img src = "instagram.png"  class ="hover-main-features" style="padding-right: 10px;"><!--Instagram link-->
+            </a>
+            <a href="Log_in.html">
+                <img src = "account.png"  class ="hover-main-features" style="padding-right:10px;"><!--Account Login page  link-->
+            </a>
+
+            
+
+            </div>
+
+
+        </td>
+    </tr>
+</table>
+
+</head>
+</div>
+<body class="login-gradient"> <!--Adding a gradient to the body itself-->
+<hr>
+<div class ="form-box" style="color:black">
+    <table width="100%"> <!-- table for side-side content-->
+        <tr>
+            <td width="50%" style="padding-right: 30px; position:relative">
+                <img src="fisherman.jpg" alt="Fisherman" style="border-radius: 30px; width:100%; height:100%;"> <!--Image on left-->
+            </td>
+            <td width="50%" style="padding-left:15px;">
+                <h1 class="form-heading">Log In</h1> <!--style the login heading-->
+                <form action="submit_form.php" method="post">
+                    <label class="form-text"for="username">Username:</label> <!--Username styling-->
+                    <br>
+                    <input class="form-text" type="text" id="username" name="username" required><!--Username input-->
+                    <br><br>
+                    <label class="form-text" for="password" >Password:</label><!--Password styling-->
+                    <br>
+                    <input class="form-text" type="password"  id="password" name="password" required><!--Password input-->
+                    <h2 align="left" style="color:#2c3892;font-family: 'Canva Sans', sans-serif; ">Rate Us:</h2>
+                    <div align="left" class="star-rating">
+                        <input type="radio" id="star5" name="rating" value="1" required>1
+                        <input type="radio" id="star4" name="rating" value="2" required>2
+                        <input type="radio" id="star3" name="rating" value="3" required>3
+                        <input type="radio" id="star2" name="rating" value="4" required>4
+                        <input type="radio" id="star1" name="rating" value="5" required>5
+                    <br><br>
+                    <!--Login/Submit button-->
+                        <input class="form-text" type="submit"style="background-color: #ffa500; color: white; border: none; padding: 10px 20px; cursor: pointer;" value="Log In">                    
+                    
+        
+                    </form>
+            </td>
+        </tr>
+    </table>
+</div>
+<br></br>
+<br></br>
+<br></br>
+
+<footer class="footer">
+    <hr>
+    <p align="left">Contact Us : 02245434543 </p>
+    <p align="left">Email : travellk.enjoyoyurtravels.com</p>
+    <p align="left" id ="instagram">Follow Us : @travellk</p>
+    <p align="left">Address : No.45, Kings Road, Colombo, Sri Lanka</p>
+    <p class ="footer" >&copy; 2024 Sri Lanka Travel Guide. All rights reserved.</p>
+
+
+    <hr>
+
+</footer>
+
+
+</body>
+</html>

@@ -1,0 +1,118 @@
+<html>
+<head>
+<link rel="icon" type="image/svg+xml" href="favicon.svg"><!--Favicon-->
+<meta charset="UTF-8"><!--external css for styling-->
+<link rel="stylesheet"  href="styles.css"> 
+<script src="translate.js"></script> <!--External Javascript for translation-->
+<script src="https://translate.googleapis.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+    <title>Home</title><!--Tittle--> 
+    <style>-->
+        body {
+            background-color: #fafafa;
+            margin: 5;
+            padding: 20px;
+        }
+    </style>
+    <!--sets margins to all pages at 5px and padding at 20px-->
+<div class="header">
+<table width="100%">
+    <tr>
+        <td style = "width:min-content;">
+            <a href = "index.html"><!--Making sure the logo links to the home page-->
+            <img src = "logo.svg" alt = "logo" width = "250px" height = 75px style="align-items: center" class="hover-image" class="logo">
+            </a>
+        </td>
+       
+        <td style= "align-items:center;" class="navbar"> <!--Navigation Bar Elements with links to respective pages-->
+            <a href = "Destinations.html"  class="hover-text"><b>Destinations</b></a>
+            <a href = "Accommodation.html" class="hover-text" ><b>Accommodation</b></a>
+            <a href = "Food.html" class="hover-text"><b>Food</b></a>
+            <a href = "Transport.html"   class="hover-text"><b>Transport</b></a>
+            <a href = "About.html" class="hover-text"><b>About Us</b></a>
+        </td>
+        <td style=" text-align:right; position:relative;"> <!--4 icons on right-->
+            <div style="position:relative;display:inline-block; cursor:pointer;" onclick="toggleTranslate();">
+                <img src = "translate.png" class ="hover-translate" style="padding-right: 10px;"><!--Translate feature-->
+                <div id="translateBox" style ="display:none;position:absolute;top:30px;right:0;background:white;border:2px solid #ffa500;border-radius:10px;padding:10px;z-index:9999;box-shadow:0px 4px 10px rgba(0,0,0,0.2);">
+                <div id="google_translate_element"></div>
+                </div>
+            </div>
+            
+            <img src = "favourites.png"class ="hover-main-features" style="padding-right:10px;"><!--Favourites feature-->
+            <a href="#instagram.com">
+                <img src = "instagram.png"  class ="hover-main-features" style="padding-right: 10px;"><!--Instagram link-->
+            </a>
+            <a href="Log_in.html">
+                <img src = "account.png"  class ="hover-main-features" style="padding-right:10px;"><!--Account Login page  link-->
+            </a>
+
+
+        </td>
+    </tr>
+</table>
+
+</head>
+</div>
+<body>
+<hr>
+</hr>
+ <!-----------------------------------------------------------------------------TOP-------------------------------------------------------------->
+<div style="position: relative;" class="carousel-container">  <!--Creating a Image slider/carousel for banner-->
+    <div class="carousel">
+        <img src = "banner1.svg" width = "100%" height = "100%">
+        <img src = "banner2.svg">
+        <img src = "banner3.svg">
+        <img src = "banner4.svg">
+    </div>
+</div>
+<!--Applying a color gradient to the text-->
+<h1 class="gradienttext" style="position: absolute; top: 15%; left: 20%; transform: translate(-50%,-50%); font-family: 'Canva Sans', sans-serif;">Sri Lanka</h1>
+<h2 class="gradientsubtext" style="position: absolute; top: 22%; left: 230px; transform: translate(-50%,-50%); font-family: 'Canva Sans', sans-serif;">Explore PARADISE</h2>
+<a href = "Destinations.html" class="buttons">
+    <img src="Plan.png" alt="Plan Your Trip" width="150px" height="50px" class="hover-image" style="position: absolute; top: 28%; left: 18%; transform: translate(-50%,-50%);">
+    </a>
+</div>
+
+<!-----------------------------------------------------------------------------MIDDLE-------------------------------------------------------------->
+<table style= width:100%; padding:10px; align:center;> <!-- creating a table for side-side content display-->
+    <tr padding:10px column-gap:20px;>
+        <td width="45%" height="30%" column-gap:20px;>
+            <img src = "Galle.webp" alt="Galle-Bird's Eye View" class="box-round" width="100%">
+        </td> <!--Image on left, alt added-->
+        <td width="10%">    </td>
+        <td style ="width:45%;padding:20px" class="maintext" >
+            <h1 class="gradienttext" style="font-size: 30px;"><b>WELCOME TO SRI LANKA</b></h1><!--adding a pink-white gradient for the text-->
+            <p class="maintext"style="font:Canva Sans;Sans Serif">Discover the wonders of Sri Lanka with us! Experience the colorful food,culture and natural elegance of our enchanted island PARADISE!!
+                Travelling long distance can be exhaustiing and it takes even more to plan to have a good time. Which is why we are here, to help you plan your  trip with ease. Here at travelLK, we help you make the your travel planning as easily as possible, you can book accomodation,hire transport, plan your deestinations, learn about the country, and much more. Making your experienceas comfortable and as enjoyable, so you can take your mind offf all this stress on planning and hand that to us. Let the magic of our Islad amaze you and make you head back with tons of memories.
+            </p>
+        </td>
+        </tr>
+</table>
+
+<br>
+
+</br>
+<br></br>
+<br></br>
+<br></br>
+<br></br>
+<br></br>
+<br></br>
+<!-----------------------------------------------------------------------------BOTTOM-------------------------------------------------------------->
+<footer class="footer">
+    <hr>
+    <p align="left">Contact Us : 02245434543 </p>
+    <p align="left">Email : travellk.enjoyoyurtravels.com</p>
+    <p align="left" id ="instagram">Follow Us : @travellk</p>
+    <p align="left">Address : No.45, Kings Road, Colombo, Sri Lanka</p>
+    <p class ="footer" >&copy; 2024 Sri Lanka Travel Guide. All rights reserved.</p>
+
+
+    <hr>
+
+</footer>
+
+
+
+</body>
+</html>

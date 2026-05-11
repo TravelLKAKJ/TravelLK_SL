@@ -1,0 +1,164 @@
+<html>
+<head>
+<link rel="icon" type="image/svg+xml" href="favicon.svg"><!--Favicon-->
+<meta charset="UTF-8"><!--external css for styling-->
+<link rel="stylesheet"  href="styles.css"> 
+<script src="translate.js"></script> <!--External Javascript for translation-->
+<script src="https://translate.googleapis.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+    <title>Home</title><!--Tittle--> 
+    <style>-->
+        body {
+            background-color: #fafafa;
+            margin: 5;
+            padding: 20px;
+        }
+    </style>
+    <!--sets margins to all pages at 5px and padding at 20px-->
+<div class="header">
+<table width="100%">
+    <tr>
+        <td style = "width:min-content;">
+            <a href = "index.html"><!--Making sure the logo links to the home page-->
+            <img src = "logo.svg" alt = "logo" width = "250px" height = 75px style="align-items: center" class="hover-image" class="logo">
+            </a>
+        </td>
+       
+        <td style= "align-items:center;" class="navbar"> <!--Navigation Bar Elements with links to respective pages-->
+            <a href = "Destinations.html"  class="hover-text"><b>Destinations</b></a>
+            <a href = "Accommodation.html" class="hover-text" ><b>Accommodation</b></a>
+            <a href = "Food.html" class="hover-text"><b>Food</b></a>
+            <a href = "Transport.html"   class="hover-text"><b>Transport</b></a>
+            <a href = "About.html" class="hover-text"><b>About Us</b></a>
+        </td>
+        <td style=" text-align:right; position:relative;"> <!--4 icons on right-->
+            <div style="position:relative;display:inline-block; cursor:pointer;" onclick="toggleTranslate();">
+                <img src = "translate.png" class ="hover-translate" style="padding-right: 10px;"><!--Translate feature-->
+                <div id="translateBox" style ="display:none;position:absolute;top:30px;right:0;background:white;border:2px solid #ffa500;border-radius:10px;padding:10px;z-index:9999;box-shadow:0px 4px 10px rgba(0,0,0,0.2);">
+                <div id="google_translate_element"></div>
+                </div>
+            </div>
+            
+            <img src = "favourites.png"class ="hover-main-features" style="padding-right:10px;"><!--Favourites feature-->
+            <a href="#instagram.com">
+                <img src = "instagram.png"  class ="hover-main-features" style="padding-right: 10px;"><!--Instagram link-->
+            </a>
+            <a href="Log_in.html">
+                <img src = "account.png"  class ="hover-main-features" style="padding-right:10px;"><!--Account Login page  link-->
+            </a>
+
+
+        </td>
+    </tr>
+</table>
+
+</head>
+</div>
+</div>
+
+
+
+<div class="accommodation-box"> <!--Creating a container for each option of hotel/accomodation-->
+    <table width="100%">
+        <tr>
+            <td width="50%" style="margin-right: 10px; position:relative"class="accom-carousel-container">
+                <div class="accom-carousel"> <!--adding a image slider to half of the container-->
+                    <img src="shangrilla.jpg"class="accommodation-box-img">
+                    <img src="shangrilla2.jpg" class="accommodation-box-img">
+                    <img src="shangrilla3.jpg" class="accommodation-box-img">
+                    <img src="shangrilla4.webp" class="accommodation-box-img">
+                </div>
+
+
+
+            </td>
+            <td width="50%" style="margin-left: 10px;"> <!--Adding section for info---->
+                <h1 class="accom-heading">Shangrilla Golf Resort and Spa (Hambanthota)</h1>
+                <p class="accom-text">Shangrilla is a beautiful luxurious hotel located in Hambanthota, equipped with world-class facilities and golf course.</p>
+                <br>
+                <a href="https://www.shangri-la.com/hambantota/shangrila/">
+                    <img src="book.svg" align="right"class="book"><!--Book Now button linking to booking page of hotel-->
+                </a>
+                <img src="4-star.svg" align="left" class="rating"> <!--rating for hotel-->
+            </td>
+        </tr>
+    </table>
+</div>
+
+<div class="accommodation-box">
+    <table width="100%">
+        <tr>
+            <td width="50%" style="margin-right: 10px; position:relative"class="accom-carousel-container">
+                <div class="accom-carousel">
+                    <img src="life1.png" alt="Cinnamon Life - City Of Dreams" class="accommodation-box-img">
+                    <img src="life2.jpg" alt="Cinnamon Life - City Of Dreams" class="accommodation-box-img">
+                    <img src="life3.avif" alt="Cinnamon Life - City Of Dreams" class="accommodation-box-img">
+                    <img src="life4.jpg" alt="Cinnamon Life - City Of Dreams" class="accommodation-box-img">
+                    <img src="life5.avif" alt="Cinnamon Life - City Of Dreams" class="accommodation-box-img">
+
+                </div>
+
+
+
+            </td>
+            <td width="50%" style="margin-left: 10px;">
+                <h1 class="accom-heading">Cinnamon Life - City Of Dreams (Colombo)</h1>
+                <p class="accom-text">Cinnamon Life is one of the latest luxurious hotels located in the heart of Colombo, offering world-class service and prestige with modern and revolutionary architecture.</p>
+                <br>
+                <a href="https://www.cinnamonhotels.com/cinnamon-life-city-of-dreams-sri-lanka?utm_source=google&utm_medium=organic&utm_campaign=gbp">
+                    <img src="book.svg" align="right"class="book">
+                </a>
+                <img src="5-star.svg" align="left" class="rating">
+            </td>
+        </tr>
+    </table>
+</div>
+
+
+<div class="accommodation-box">
+    <table width="100%">
+        <tr>
+            <td width="50%" style="margin-right: 10px; position:relative"class="accom-carousel-container">
+                <div class="accom-carousel">
+                    <img src="aliya4.jpg" class="accommodation-box-img">
+                    <img src="aliya5.jpg" class="accommodation-box-img">
+                    <img src="aliya2.webp" class="accommodation-box-img">
+                    
+
+
+                </div>
+
+
+
+            </td>
+            <td width="50%" style="margin-left: 10px;">
+                <h1 class="accom-heading">Aliya Resort and Spa (Sigirya)</h1>
+                <p class="accom-text">Aliya Resort and Spa is a peaceful yet luxurious retreat located in the historic town of Sigirya with a view right by the Sigirya Rock, offering a more Sri Lankan experience away from all the hustle and bustle in the city.</p>
+                <br>
+                <a href="https://www.themacollection.com/aliya-resort/">
+                    <img src="book.svg" align="right"class="book">
+                </a>
+                <img src="3-star.svg" align="left" class="rating">
+            </td>
+        </tr>
+    </table>
+</div>
+<br></br>
+<br></br>
+<br></br>
+
+<footer class="footer">
+    <hr>
+    <p align="left">Contact Us : 02245434543 </p>
+    <p align="left">Email : travellk.enjoyoyurtravels.com</p>
+    <p align="left" id ="instagram">Follow Us : @travellk</p>
+    <p align="left">Address : No.45, Kings Road, Colombo, Sri Lanka</p>
+    <p class ="footer" >&copy; 2024 Sri Lanka Travel Guide. All rights reserved.</p>
+
+
+    <hr>
+
+</footer>
+
+
+</body>
+</html>
